@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KAOS Navigation</string>
+    <string name="hold_harmless_title">Beta Testing Agreement</string>
+    <string name="hold_harmless_agree">I Agree</string>
+</resources>
